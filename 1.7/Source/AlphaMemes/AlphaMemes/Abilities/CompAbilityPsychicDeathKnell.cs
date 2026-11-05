@@ -21,7 +21,7 @@ namespace AlphaMemes
 			Pawn pawn = target.Thing as Pawn;
 			Pawn caster = this.parent.pawn;
 
-			if (pawn != null && caster!= null && pawn.Downed)
+			if (pawn != null && caster?.needs!= null && pawn.Downed)
 			{
                 if (this.parent.pawn.Ideo?.HasMeme(InternalDefOf.AM_PsychicVampirism) != true)
                 {
