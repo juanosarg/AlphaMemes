@@ -911,5 +911,13 @@
 		<replacementPatterns>
 			<li>AM_HeartExtraction</li>
 		</replacementPatterns>
+		<requireOne>
+			<li>
+				<li>Execution_DontCare</li>
+				<li>Execution_RespectedIfGuilty</li>
+				<li>Execution_Required</li>
+			</li>
+			
+		</requireOne>
 	</MemeDef>
 </Defs>

@@ -58,10 +58,13 @@ namespace AlphaMemes
                     int num= (int)victim.health?.hediffSet?.GetPartHealth(bodyPartRecord) + 1000;
 
                     
-                    DamageInfo damageInfo = new DamageInfo(DamageDefOf.Cut, (float)num, 999f, -1f, pawn, bodyPartRecord, null, DamageInfo.SourceCategory.ThingOrUnknown, null, true, true);
+                    DamageInfo damageInfo = new DamageInfo(DamageDefOf.ExecutionCut, (float)num, 999f, -1f, pawn, bodyPartRecord, null, DamageInfo.SourceCategory.ThingOrUnknown, null, true, true);
                     damageInfo.SetAllowDamagePropagation(false);
                     victim.TakeDamage(damageInfo);
-
+                    if (!victim.Dead)
+                    {
+                        victim.Destroy(DestroyMode.KillFinalize);
+                    }
                 }
 
 

@@ -35,7 +35,7 @@ namespace AlphaMemes
         {
 
 			List<PawnKindDef> totalAnimalList = (from x in DefDatabase<PawnKindDef>.AllDefsListForReading
-											where x.RaceProps.Animal && !x.RaceProps.Dryad
+											where x.RaceProps.Animal && !x.RaceProps.Dryad && !x.defName.Contains("VDE_AwakenedDryad_")
 											select x).ToList();
 			totalAnimals = totalAnimalList.Count;
 			base.SpawnSetup(map, respawningAfterLoad);
